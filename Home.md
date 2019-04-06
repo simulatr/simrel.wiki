@@ -1,1 +1,1 @@
-Welcome to the simrel wiki!
+`simrel` is a tool for simulating data based on a linear model. It allows users to simulate multi-response data and can specify various properties of the model. With the combination of these parameters, one can simulate data with a wide range of properties. This helps in accessing, evaluating and comparing different methods, models and algorithms. The tool can also be used in education where a teacher can simulate data that can express or show certain aspect they are trying to convey.
